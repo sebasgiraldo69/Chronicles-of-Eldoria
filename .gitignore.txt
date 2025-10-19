@@ -1,0 +1,78 @@
+# ===================================================
+# UNITY - ARCHIVOS Y CARPETAS GENERADAS AUTOMÁTICAMENTE
+# ===================================================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+sysinfo.txt
+Recordings/
+
+# Evita cache de paquetes y artefactos de compilación
+[Ll]ibrary/PackageCache/
+[Ll]ibrary/Artifacts/
+[Ll]ibrary/ShaderCache/
+[Ll]ibrary/ScriptAssemblies/
+
+# ===================================================
+# ARCHIVOS DE CONFIGURACIÓN DEL EDITOR E IDE
+# ===================================================
+
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# Visual Studio / Rider
+*.csproj
+*.unityproj
+*.sln
+*.sln.dotsettings
+*.DotSettings
+*.vsconfig
+.vs/
+*.tmp
+
+# ===================================================
+# ARCHIVOS DE PLATAFORMAS / BUILDS
+# ===================================================
+
+*.apk
+*.aab
+*.xcodeproj
+*.xcworkspace
+*.ipa
+*.app
+*.exe
+*.dll
+*.lib
+*.so
+*.dylib
+
+# ===================================================
+# OTROS ARCHIVOS TEMPORALES / LOGS
+# ===================================================
+
+*.log
+*.orig
+*.bak
+*.tmp
+*.swp
+
+# ===================================================
+# ARCHIVOS DE CONTROL DE VERSIONES O INTERNOS
+# ===================================================
+
+.DS_Store
+Thumbs.db
