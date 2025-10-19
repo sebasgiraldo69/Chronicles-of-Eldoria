@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Sheep_idle
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: -6879290243380990860, guid: 7f5ec8f91a5f88e42a896069913747ab, type: 3}
+  - {fileID: 6416055995298698269, guid: 7f5ec8f91a5f88e42a896069913747ab, type: 3}
+  - {fileID: -1385137418063276101, guid: 7f5ec8f91a5f88e42a896069913747ab, type: 3}
+  - {fileID: -6629803274111058658, guid: 7f5ec8f91a5f88e42a896069913747ab, type: 3}
+  - {fileID: -8493763510348472219, guid: 7f5ec8f91a5f88e42a896069913747ab, type: 3}
+  - {fileID: 2319856288088244163, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: -3562576923617104382, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: -7349116212589438002, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: -4662078214707794950, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: -6617081139439527395, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: -6189691028752884913, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: -6189691028752884913, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: 7296908222152865420, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: -2352777100355612254, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: -3659949348702606643, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: 5630160346097760845, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: 5439255145328125195, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  - {fileID: -8736350461500244166, guid: df73d0fe981326444a8a51fde5c5a197, type: 3}
+  m_MinSpeed: 5
+  m_MaxSpeed: 5
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 1
+  m_TileAnimationFlags: 8
